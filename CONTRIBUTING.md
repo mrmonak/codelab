@@ -1,3 +1,1 @@
-:anger:
-:cursing_face:
-How do you do?
+I had a great meeting.
