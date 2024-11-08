@@ -1,3 +1,1 @@
-Nice to hear from you.
-:brown_heart:
-lOGREGPROSTATICCARCINOMa
+2035-01-30
