@@ -1,2 +1,1 @@
-:hushed:
-:laughing:
+Nice meeting you!
