@@ -1,2 +1,1 @@
-B1SPS
-It’s lovely to meet you.
+Pleased to meet you.
