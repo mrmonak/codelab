@@ -1,2 +1,0 @@
-DANABOT
-my_vueJS
