@@ -1,1 +1,1 @@
-kNz
+python-netifaces
