@@ -1,2 +1,1 @@
-Delighted to make your acquaintance.
-compressor
+powerpoint
