@@ -1,1 +1,2 @@
 LightNovelSniffer-Flutter
+google-mapit
