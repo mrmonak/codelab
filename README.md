@@ -1,2 +1,1 @@
-k2xwpHqS
-league-frontend
+It was nice talking to you.
