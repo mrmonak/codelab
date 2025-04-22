@@ -1,1 +1,2 @@
 slang_travel
+nodeTutorialSequelize-nodeTutorialSequelize
