@@ -1,2 +1,1 @@
-slang_travel
-nodeTutorialSequelize-nodeTutorialSequelize
+FONT-AWESOME-SOSWAPP
