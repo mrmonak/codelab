@@ -1,1 +1,1 @@
-Looking forward to working with you.
+It is fun chatting with you.
