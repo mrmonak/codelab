@@ -1,2 +1,1 @@
-:space_invader:
-How do you do?
+I’m looking forward to working with you.
