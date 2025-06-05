@@ -1,2 +1,1 @@
-It’s been a pleasure meeting you!
-It was nice to have met you.
+Thank you for interacting with me.
