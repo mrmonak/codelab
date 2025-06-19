@@ -1,2 +1,1 @@
-Looking forward to working with you.
-I had a great time!
+It was nice meeting you!
