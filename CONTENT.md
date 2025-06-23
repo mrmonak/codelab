@@ -1,2 +1,1 @@
-extlib_decimal
-:smirk_cat:
+react-capitulo-8
