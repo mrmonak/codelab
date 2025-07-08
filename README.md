@@ -1,3 +1,1 @@
-:joy_cat:
-:innocent:
-:smile:
+ALGEBRALINEAL
