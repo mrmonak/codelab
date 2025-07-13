@@ -1,1 +1,1 @@
-:pleading_face:
+It was nice talking to you.
