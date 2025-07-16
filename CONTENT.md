@@ -1,1 +1,2 @@
 wudder-js
+serverless-scripts
