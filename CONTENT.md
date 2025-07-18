@@ -1,2 +1,1 @@
-wudder-js
-serverless-scripts
+It was lovely meeting you!
