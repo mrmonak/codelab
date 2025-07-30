@@ -1,3 +1,1 @@
-tddisgIC
-Nice to hear from you.
-:scream_cat:
+It was nice to have met you!
