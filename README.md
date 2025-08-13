@@ -1,2 +1,1 @@
-Have a nice day!
-Thank you for your visit!
+Looking forward to working with you.
