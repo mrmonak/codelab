@@ -1,1 +1,1 @@
-INTELLIGENCE_geospatiale
+kodi-playlist-updater
