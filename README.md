@@ -1,2 +1,1 @@
-:speak_no_evil:
-stal-in
+Nice to hear from you!
