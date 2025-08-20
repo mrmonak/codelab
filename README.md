@@ -1,1 +1,1 @@
-jUi
+-webx-core
