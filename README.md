@@ -1,2 +1,1 @@
-W9FjNaHSilf
-deprem
+2018-07-04
